@@ -3,7 +3,7 @@ for number in my_number :
     if number % 2 == 0 :
         print(f'The Number {number} Is Even')
     else:
-        print(f'The Number {number} Is Old')
+        print(f'The Number {number} Is Odd')
 else:
         print(f'+'*22)
         print(f'<<<<<<Finished>>>>>>')
